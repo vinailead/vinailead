@@ -2,7 +2,7 @@
 
 ## I am Vinoth 
 
-**AI Consultant · AI Builder · AI Architect · AI Engineer**
+**AI Consultant · AI Builder · AI Architect · **
 
 I take enterprise AI workflows from ambiguous business problem to **governed, observable, evaluated, cost-bounded production systems**
 
