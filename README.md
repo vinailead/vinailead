@@ -4,7 +4,7 @@
 
 **AI Consultant · AI Builder · AI Architect · AI Engineer**
 
-I take enterprise AI workflows from ambiguous business problem to **governed, observable, evaluated, cost-bounded production systems**—not fragile prompt demos.
+I take enterprise AI workflows from ambiguous business problem to **governed, observable, evaluated, cost-bounded production systems**
 
 **Focus:** Agentic AI · Hybrid/Multimodal RAG · Agent Harnesses · ADLC · MCP & Tool Calling · OpenTelemetry · Evals · AI Governance (PII, Prompt-Injection, HITL, Budget Guards)
 
