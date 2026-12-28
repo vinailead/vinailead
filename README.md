@@ -1,6 +1,6 @@
 ## Hi there 👋
--->
-# I am Vinoth 
+
+## I am Vinoth 
 
 **AI Consultant · AI Builder · AI Architect · AI Engineer**
 
