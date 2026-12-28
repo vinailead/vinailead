@@ -1,6 +1,6 @@
 ## Hi there 👋
 -->
-# Vinoth — Forward Deployed AI Engineer
+# I am Vinoth 
 
 **AI Consultant · AI Builder · AI Architect · AI Engineer**
 
